@@ -1,0 +1,15 @@
+---
+layout: default
+title: thoughts
+---
+<h2>thoughts</h2>
+<p>random ramblings, updates, and whatever else.</p>
+
+<ul>
+  {% for post in site.posts %}
+    <li>
+      <a href="{{ post.url }}">{{ post.title }}</a>
+      <span>— {{ post.date | date: "%b %d, %Y" }}</span>
+    </li>
+  {% endfor %}
+</ul>

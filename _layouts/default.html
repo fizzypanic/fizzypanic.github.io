@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>{{ page.title }} | fizzy.moe</title>
+        <link rel="stylesheet" href="/styles.css">
+    </head>
+    <body>
+        <div class="top-nav-container">
+            <div class="header">
+                <h1><a href="/" style="text-decoration: none;"><span class="rainbow">fizzy.moe</span></a></h1>
+            </div>
+            <div class="bar">
+                <a href="/">home</a>
+                <a href="/blog/">thoughts</a>
+                <a href="/whoami.html">who am i?</a>
+            </div>
+        </div>
+
+        <div class="body">
+            {{ content }}
+
+            <div class="webring">
+                This website is part of the <a href="https://aecc-uprrp.github.io/webring/">AECC Webring</a>. &#124; <a href="https://aecc-uprrp.github.io/webring/redirect?dir=prev&from=">Previous Site</a> &#124;
+                <a href="https://aecc-uprrp.github.io/webring/redirect?from=">Next Site</a>
+            </div>
+        </div>
+    </body>
+</html>
