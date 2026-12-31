@@ -1,1 +1,8 @@
+title: fizzy.moe
+description: random ramblings, updates, and whatever else.
+url: "https://fizzypanic.github.io"
 permalink: /blog/:year/:month/:day/:title/
+
+plugins:
+  - jekyll-feed
+
