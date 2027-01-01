@@ -1,3 +1,9 @@
+---
+"layout:": post
+"title:": Destiny and Mismanagement
+"description:": devotion, bravery, sacrifice, death.
+---
+
 # Destiny and Mismanagement
 
 *Hey! This blog post was written well over five months ago, and I'm aware Destiny 2 has been... 'revived' - to say the least.*
