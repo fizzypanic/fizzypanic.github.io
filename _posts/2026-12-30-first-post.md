@@ -1,7 +1,7 @@
 ---
-"layout:": post
-"title:": Destiny and Mismanagement
-"description:": devotion, bravery, sacrifice, death.
+layout: post
+title: Destiny and Mismanagement
+description: devotion, bravery, sacrifice, death.
 ---
 
 # Destiny and Mismanagement
